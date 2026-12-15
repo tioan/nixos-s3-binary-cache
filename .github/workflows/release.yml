@@ -1,0 +1,9 @@
+name: release
+on:
+  push:
+    tags: ['v[0-9]*']
+permissions:
+  contents: write
+jobs:
+  release:
+    uses: tioan/.github/.github/workflows/release.yml@5cfa1d9936bd7842bf7ad6f1a1ddb1c58de9f406
