@@ -1,0 +1,12 @@
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check:
+    uses: tioan/.github/.github/workflows/check.yml@046269984d50901d1fc5efa226b33597064a23f9 # v0.2.0
+    with:
+      runners: '["ubuntu-latest", "macos-latest"]'
